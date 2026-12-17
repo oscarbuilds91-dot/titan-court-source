@@ -21,3 +21,6 @@ Sunstone Legends: Wrath runs on Babylon.js and must stay smooth on a phone (targ
 - Run the Performance Lab (Developer Suite) in the crypt before and after, and report both.
 - Check it on the phone, not only on a desktop.
 - Keep the crypt a data-driven layout (rooms, themes, lanes), as the existing crypts are.
+
+## Assets
+See `docs/asset-catalog.md` for every model, texture and sound in the prezona `Assets-v1` release (names and ids). Reuse these before inventing new ones.
